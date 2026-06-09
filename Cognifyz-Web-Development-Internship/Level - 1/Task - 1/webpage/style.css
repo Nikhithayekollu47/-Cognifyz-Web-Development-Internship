@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding:50px;
+}
+
+h1{
+    color:#465b6f;
+}
+
+p{
+    font-size:18px;
+    color:#523e3e;
+}
+
+img{
+    max-width:100%;
+    width:500px;
+    height:auto;
+    border-radius:10px;
+    margin-top:20px;
+}

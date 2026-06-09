@@ -1,0 +1,19 @@
+body{
+    background:#f5f7fa;
+    font-family:Arial, sans-serif;
+}
+
+.grid-box{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    border-radius:10px;
+    font-size:22px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.grid-box:hover{
+    transform:scale(1.05);
+}

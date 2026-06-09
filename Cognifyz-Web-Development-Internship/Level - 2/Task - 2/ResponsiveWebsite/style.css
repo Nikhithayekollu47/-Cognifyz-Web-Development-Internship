@@ -1,0 +1,30 @@
+body{
+    font-family:Arial;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.box{
+    background:#f1f5f9;
+    padding:50px;
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+}

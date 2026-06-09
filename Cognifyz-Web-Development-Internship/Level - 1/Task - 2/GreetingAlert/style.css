@@ -1,0 +1,18 @@
+body{
+    font-family:Arial;
+    text-align:center;
+    background:#eef2f7;
+}
+
+.container{
+    margin-top:180px;
+}
+
+button{
+    padding:15px 25px;
+    border:none;
+    background:#2ecc71;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
